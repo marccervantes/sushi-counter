@@ -25,9 +25,10 @@ export default function Home() {
   const reset = () => setCount(0);
   
   return (
-    <div className="bg-[#fa8072] flex flex-col items-center justify-center min-h-screen px-4 py-8">
+    <div className="flex flex-col items-center justify-center px-4 py-8 min-h-screen -mt-12">
       <div className="text-center space-y-8 max-w-md w-full">
         <div className="counter-display text-foreground select-none">
+          <h1 className="text-6xl font-bold text-white">Sushi counter</h1>
           <Image
             className="m-auto"
             src="/images/sushi.webp"
@@ -35,7 +36,7 @@ export default function Home() {
             width={300}
             height={300}
           />
-          <p className="text-9xl">{count}</p>
+          <p className="text-9xl text-white">{count}</p>
         </div>
         
         <div className="flex gap-4 justify-center">
@@ -64,7 +65,6 @@ export default function Home() {
           </button>
         </div>
         
-        {/* Reset button */}
         <div className="flex justify-center">
           <button
             onClick={reset}
@@ -74,6 +74,9 @@ export default function Home() {
           </button>
         </div>
       </div>
+      <footer className="fixed bottom-0 mt-12 py-6 text-center text-sm text-white">
+        © {new Date().getFullYear()} - Designed <span className='font-sans'>&</span> coded by <span><a href='https://www.linkedin.com/in/marc-cervantes-garcia/'>Marc Cervantes Garcia</a></span>
+      </footer>
     </div>
   );
 }
