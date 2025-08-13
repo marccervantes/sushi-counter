@@ -21,6 +21,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
+        // className={`${spaceGrotesk.className} overflow-hidden antialiased bg-[#fa8072]`}
         className={`${spaceGrotesk.className} antialiased bg-[#fa8072]`}
       >
         {children}
